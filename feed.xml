@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>ニュースのトビラ</title><link>https://news-no-tobira.pages.dev/</link><language>ja</language>
 <atom:link href="https://mainichi-market-radio.github.io/news-no-tobira/feed.xml" rel="self" type="application/rss+xml"/>
-<description><![CDATA[実際のニュースを1つ取り上げ、何が起きているのか、なぜそう決まったのかを、いくつもの角度からわかりやすく解説します。さらに、歴史の中の似た出来事をふり返り、これからを考えるための材料をお届けします。聞き手のみのりと解説役のジロウの会話で進む、10〜20分の音声番組です。
+<description><![CDATA[実際のニュースを1つ取り上げ、何が起きているのか、なぜそう決まったのかを、いくつもの角度からわかりやすく解説します。さらに、歴史の中の似た出来事をふり返り、これからを考えるための材料をお届けします。聞き手のみのりと解説役のジロウの会話で進む、10分程度の音声番組です。
 
 この番組はAIが制作し、AIの音声でお届けしています。報道や論評ではなく、ニュースを入口に考えるための教養番組です。特定の政党・政治家・国・立場を支持したり、未来を断定したりはしません。内容は各回に記した時点の情報にもとづくため、その後の続報で状況が変わっていることがあります。]]></description><copyright>© 2026 MISAWA SI AGENT</copyright>
 <itunes:author>MISAWA SI AGENT</itunes:author><itunes:owner><itunes:name>MISAWA SI AGENT</itunes:name><itunes:email>shoukai.jp@gmail.com</itunes:email></itunes:owner>
